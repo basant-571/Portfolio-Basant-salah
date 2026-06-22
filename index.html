@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Basant Salah — UI/UX Designer and Frontend Developer. Portfolio showcasing design projects, skills, and professional experience.">
+  <meta name="keywords" content="UI/UX Designer, Frontend Developer, Basant Salah, Portfolio, Web Design">
+  <meta name="author" content="Basant Salah">
+  <meta property="og:title" content="Basant Salah | UI/UX Designer & Frontend Developer">
+  <meta property="og:description" content="Passionate UI/UX Designer and Frontend Developer creating user-centered digital experiences.">
+  <meta property="og:type" content="website">
+  <title>Basant Salah | UI/UX Designer & Frontend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-content">
+      <div class="loader-logo">BS</div>
+      <div class="loader-bar"><span class="loader-progress"></span></div>
+      <p class="loader-text">Crafting Experience...</p>
+    </div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-outline" id="cursorOutline" aria-hidden="true"></div>
+
+  <!-- Scroll Progress -->
+  <div class="scroll-progress" id="scrollProgress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Page scroll progress">
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- Animated Background -->
+  <div class="bg-shapes" aria-hidden="true">
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+    <div class="shape shape-3"></div>
+    <div class="shape shape-4"></div>
+    <div class="shape shape-5"></div>
+    <div class="particles" id="particles"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="nav-logo" aria-label="Basant Salah Home">
+        <span class="logo-text">Basant</span><span class="logo-accent">.</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark and light mode">
+        <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="hero-greeting">Hi, I'm</p>
+          <h1 class="hero-title">
+            <span class="gradient-text">Basant Salah</span>
+          </h1>
+          <div class="typing-wrapper">
+            <span class="typing-prefix">I'm a </span>
+            <span class="typing-text" id="typingText" aria-live="polite"></span>
+            <span class="typing-cursor" aria-hidden="true">|</span>
+          </div>
+          <p class="hero-description">
+            I am a passionate UI/UX Designer and Frontend Developer with experience in creating user-centered digital products. I specialize in transforming complex ideas into intuitive and visually appealing experiences while combining creativity with problem-solving skills. Currently pursuing postgraduate studies in Computer Science and continuously exploring innovative technologies and design methodologies.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary hover-lift">Explore Portfolio</a>
+            <a href="#projects" class="btn btn-outline hover-lift">View Projects</a>
+          </div>
+        </div>
+        <div class="hero-visual reveal reveal-delay">
+          <div class="hero-image-wrapper">
+            <div class="hero-glow"></div>
+            <div class="hero-avatar">
+              <img src="image/Gemini_Generated_Image_wzuwfowzuwfowzuw-removebg-preview.png" alt="">
+                  <linearGradient id="skinGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" style="stop-color:#FDDBB5"/>
+                    <stop offset="100%" style="stop-color:#E8B88A"/>
+                  </linearGradient>
+                  <linearGradient id="hairGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" style="stop-color:#2D1B4E"/>
+                    <stop offset="100%" style="stop-color:#4A2C7A"/>
+                  </linearGradient>
+                  <linearGradient id="shirtGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" style="stop-color:#8B5CF6"/>
+                    <stop offset="100%" style="stop-color:#A78BFA"/>
+                  </linearGradient>
+                </defs>
+                <ellipse cx="200" cy="420" rx="120" ry="20" fill="rgba(139,92,246,0.15)"/>
+                <path d="M120 380 Q200 400 280 380 L280 480 L120 480 Z" fill="url(#shirtGrad)"/>
+                <ellipse cx="200" cy="200" rx="85" ry="95" fill="url(#skinGrad)"/>
+                <path d="M115 180 Q200 80 285 180 Q280 120 200 100 Q120 120 115 180" fill="url(#hairGrad)"/>
+                <ellipse cx="170" cy="195" rx="8" ry="10" fill="#2D1B4E"/>
+                <ellipse cx="230" cy="195" rx="8" ry="10" fill="#2D1B4E"/>
+                <path d="M185 220 Q200 235 215 220" stroke="#C4956A" stroke-width="3" fill="none" stroke-linecap="round"/>
+                <ellipse cx="160" cy="210" rx="12" ry="8" fill="rgba(255,150,150,0.3)"/>
+                <ellipse cx="240" cy="210" rx="12" ry="8" fill="rgba(255,150,150,0.3)"/>
+                <rect x="155" y="280" width="90" height="8" rx="4" fill="rgba(255,255,255,0.3)"/>
+              </svg>
+            </div>
+            <div class="floating-ui floating-ui-1">
+              <svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="8" width="40" height="32" rx="6" fill="rgba(139,92,246,0.2)" stroke="#8B5CF6" stroke-width="2"/><rect x="10" y="16" width="20" height="4" rx="2" fill="#8B5CF6"/><rect x="10" y="24" width="28" height="3" rx="1.5" fill="rgba(139,92,246,0.5)"/><rect x="10" y="30" width="24" height="3" rx="1.5" fill="rgba(139,92,246,0.3)"/></svg>
+            </div>
+            <div class="floating-ui floating-ui-2">
+              <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="rgba(167,139,250,0.2)" stroke="#A78BFA" stroke-width="2"/><path d="M12 20 L18 26 L28 14" stroke="#A78BFA" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div class="floating-ui floating-ui-3">
+              <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><rect x="6" y="6" width="14" height="14" rx="3" fill="#C4B5FD"/><rect x="24" y="6" width="14" height="14" rx="3" fill="#8B5CF6"/><rect x="6" y="24" width="14" height="14" rx="3" fill="#A78BFA"/><rect x="24" y="24" width="14" height="14" rx="3" fill="#DDD6FE"/></svg>
+            </div>
+            <div class="floating-ui floating-ui-4">
+              <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><path d="M6 30 L6 6 L30 6" stroke="#7C3AED" stroke-width="2.5" fill="none" stroke-linecap="round"/><circle cx="12" cy="22" r="3" fill="#7C3AED"/><circle cx="20" cy="14" r="3" fill="#A78BFA"/><circle cx="26" cy="20" r="3" fill="#C4B5FD"/></svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Get to know me</span>
+          <h2 class="section-title">About Me</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-image reveal">
+            <div class="about-image-frame">
+              <div class="about-image-inner">
+                <img src="image/Gemini_Generated_Image_wzuwfowzuwfowzuw-removebg-preview.png" alt="">
+                  <defs>
+                    <linearGradient id="aboutBg" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" style="stop-color:#8B5CF6"/>
+                      <stop offset="100%" style="stop-color:#6366F1"/>
+                    </linearGradient>
+                  </defs>
+                  <rect width="300" height="360" rx="20" fill="url(#aboutBg)"/>
+                  <ellipse cx="150" cy="130" rx="60" ry="65" fill="#FDDBB5"/>
+                  <path d="M90 120 Q150 50 210 120 Q205 80 150 65 Q95 80 90 120" fill="#2D1B4E"/>
+                  <ellipse cx="130" cy="125" rx="6" ry="7" fill="#2D1B4E"/>
+                  <ellipse cx="170" cy="125" rx="6" ry="7" fill="#2D1B4E"/>
+                  <path d="M140 150 Q150 160 160 150" stroke="#C4956A" stroke-width="2" fill="none"/>
+                  <path d="M100 200 Q150 220 200 200 L200 360 L100 360 Z" fill="rgba(255,255,255,0.15)"/>
+                </svg>
+              </div>
+              <div class="about-frame-accent"></div>
+            </div>
+          </div>
+          <div class="about-content reveal reveal-delay">
+            <p class="about-text">
+              Basant Salah is a UI/UX Designer and Frontend Developer with a strong passion for creating meaningful digital experiences. With a background in Computer Science and ongoing postgraduate studies, she combines analytical thinking with creative design solutions. Her expertise spans user research, interaction design, prototyping, usability testing, and modern web development.
+            </p>
+            <div class="stats-grid">
+              <div class="stat-card glass-card">
+                <span class="stat-number" data-target="25">0</span><span class="stat-plus">+</span>
+                <span class="stat-label">UI/UX Projects Completed</span>
+              </div>
+              <div class="stat-card glass-card">
+                <span class="stat-number" data-target="4">0</span><span class="stat-plus">+</span>
+                <span class="stat-label">Years of Learning & Experience</span>
+              </div>
+              <div class="stat-card glass-card">
+                <span class="stat-number" data-target="15">0</span><span class="stat-plus">+</span>
+                <span class="stat-label">Happy Clients</span>
+              </div>
+              <div class="stat-card glass-card">
+                <span class="stat-number" data-target="12">0</span><span class="stat-plus">+</span>
+                <span class="stat-label">Design Case Studies</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">My Journey</span>
+          <h2 class="section-title">Experience Journey</h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-marker">
+              <div class="timeline-dot"></div>
+            </div>
+            <div class="timeline-content glass-card">
+              <span class="timeline-date">IEEE Obour Student Branch</span>
+              <h3 class="timeline-title">UI/UX Member</h3>
+              <p class="timeline-desc">Actively participated in design activities, workshops, and collaborative projects while developing professional skills in user experience and interface design.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-marker">
+              <div class="timeline-dot"></div>
+            </div>
+            <div class="timeline-content glass-card">
+              <span class="timeline-date">Freelance</span>
+              <h3 class="timeline-title">UI/UX Designer</h3>
+              <p class="timeline-desc">Worked with multiple clients to create intuitive user experiences, wireframes, prototypes, and high-fidelity designs tailored to business objectives and user needs.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-marker">
+              <div class="timeline-dot"></div>
+            </div>
+            <div class="timeline-content glass-card">
+              <span class="timeline-date">Mentorship Role</span>
+              <h3 class="timeline-title">UI/UX Monitor</h3>
+              <p class="timeline-desc">Provided mentorship and guidance for junior designers, conducted design reviews, and supported learning activities related to UI/UX principles and best practices.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="education section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Academic Background</span>
+          <h2 class="section-title">Education</h2>
+        </div>
+        <div class="education-grid">
+          <article class="education-card glass-card reveal hover-lift">
+            <div class="education-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </div>
+            <h3 class="education-degree">Bachelor's Degree in Computer Science</h3>
+            <p class="education-institution">Obour Institutes</p>
+            <p class="education-desc">Graduated with a strong foundation in programming, software engineering, algorithms, databases, and computer systems.</p>
+          </article>
+          <article class="education-card glass-card reveal reveal-delay hover-lift">
+            <div class="education-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            </div>
+            <h3 class="education-degree">Pre-Master's Studies in Computer Science</h3>
+            <p class="education-institution">Currently Pursuing</p>
+            <p class="education-desc">Advanced studies focusing on research methodologies, algorithms, artificial intelligence, and modern computing technologies.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">What I Do Best</span>
+          <h2 class="section-title">Skills & Expertise</h2>
+        </div>
+        <div class="skills-wrapper">
+          <div class="skills-category reveal">
+            <h3 class="skills-category-title">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+              UI/UX Design Skills
+            </h3>
+            <div class="skills-grid" id="uxSkills"></div>
+          </div>
+          <div class="skills-category reveal reveal-delay">
+            <h3 class="skills-category-title">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              Technical Skills
+            </h3>
+            <div class="skills-grid" id="techSkills"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">My Work</span>
+          <h2 class="section-title">Featured Projects</h2>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card reveal hover-lift">
+            <div class="project-image">
+              <div class="project-img-placeholder project-img-1">
+                <img src="image/Slice 25.png" alt="">
+              </div>
+              <div class="project-overlay"></div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">DentBridge</h3>
+              <p class="project-desc">A comprehensive dental management platform designed to streamline communication and workflow between dental clinics and patients.</p>
+              <div class="project-tags">
+                <span class="tag">UI/UX Design</span>
+                <span class="tag">Figma</span>
+                <span class="tag">Healthcare</span>
+              </div>
+              <a href="https://www.behance.net/gallery/248243857/Dent-Bridge" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">View Project</a>
+            </div>
+          </article>
+          <article class="project-card reveal hover-lift">
+            <div class="project-image">
+              <div class="project-img-placeholder project-img-2">
+                <img src="image/Cover2.png" alt="">
+              </div>
+              <div class="project-overlay"></div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Stock Lite</h3>
+              <p class="project-desc">A smart inventory and stock management solution designed to improve business efficiency and inventory tracking.</p>
+              <div class="project-tags">
+                <span class="tag">UI Design</span>
+                <span class="tag">Dashboard</span>
+                <span class="tag">Business</span>
+              </div>
+              <a href="https://www.behance.net/gallery/244607165/Stock-Lite" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">View Project</a>
+            </div>
+          </article>
+          <article class="project-card reveal hover-lift">
+            <div class="project-image">
+              <div class="project-img-placeholder project-img-3">
+                  <img src="image/Cover.png" alt="">              
+                </div>
+              <div class="project-overlay"></div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">ParkEasy</h3>
+              <p class="project-desc">A modern parking management application focused on simplifying parking discovery and reservation processes.</p>
+              <div class="project-tags">
+                <span class="tag">Mobile App</span>
+                <span class="tag">UX Design</span>
+                <span class="tag">Prototyping</span>
+              </div>
+              <a href="https://www.behance.net/gallery/243683851/ParkEasy" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">View Project</a>
+            </div>
+          </article>
+          <article class="project-card reveal hover-lift">
+            <div class="project-image">
+              <div class="project-img-placeholder project-img-4">
+                <img src="image/WhatsApp Image 2026-05-25 at 12.32.40 AM.jpeg" alt="">
+              </div>
+              <div class="project-overlay"></div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Nafsity (نفسيتي)</h3>
+              <p class="project-desc">A mental health and emotional support application focused on helping users track emotions, manage stress, and improve well-being.</p>
+              <div class="project-tags">
+                <span class="tag">Mental Health</span>
+                <span class="tag">Figma</span>
+                <span class="tag">Arabic UI</span>
+              </div>
+              <a href="https://www.figma.com/design/eE7vIHjbjHxcwDDjocc1hu/%D9%86%D9%81%D8%B3%D9%8A%D8%AA%D9%8A" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">View Project</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials section" id="testimonials">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Client Feedback</span>
+          <h2 class="section-title">Client Testimonials</h2>
+        </div>
+        <div class="testimonials-grid">
+          <blockquote class="testimonial-card glass-card reveal hover-lift">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="testimonial-text">"Basant delivered an exceptional user experience that significantly improved our product usability. Her attention to detail and creativity exceeded our expectations."</p>
+            <footer class="testimonial-author">
+              <div class="testimonial-avatar avatar-1" aria-hidden="true"></div>
+              <div>
+                <cite class="testimonial-name">Sarah Johnson</cite>
+                <span class="testimonial-role">Product Manager</span>
+              </div>
+            </footer>
+          </blockquote>
+          <blockquote class="testimonial-card glass-card reveal reveal-delay hover-lift">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="testimonial-text">"Professional, responsive, and highly skilled. The final design perfectly reflected our vision while enhancing user engagement."</p>
+            <footer class="testimonial-author">
+              <div class="testimonial-avatar avatar-2" aria-hidden="true"></div>
+              <div>
+                <cite class="testimonial-name">Michael Brown</cite>
+                <span class="testimonial-role">Startup Founder</span>
+              </div>
+            </footer>
+          </blockquote>
+          <blockquote class="testimonial-card glass-card reveal hover-lift">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="testimonial-text">"One of the most talented designers we've worked with. Excellent communication and outstanding design quality."</p>
+            <footer class="testimonial-author">
+              <div class="testimonial-avatar avatar-3" aria-hidden="true"></div>
+              <div>
+                <cite class="testimonial-name">Emily Wilson</cite>
+                <span class="testimonial-role">Business Owner</span>
+              </div>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">What I Offer</span>
+          <h2 class="section-title">Services</h2>
+        </div>
+        <div class="services-grid" id="servicesGrid"></div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Reach Out</span>
+          <h2 class="section-title">Let's Work Together</h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <p class="contact-intro">Have a project in mind or want to collaborate? I'd love to hear from you. Let's create something amazing together.</p>
+            <ul class="contact-links">
+              <li>
+                <a href="mailto:basantsalah610@gmail.com" class="contact-link">
+                  <span class="contact-link-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                  </span>
+                  basantsalah610@gmail.com
+                </a>
+              </li>
+              <li>
+                <a href="https://www.linkedin.com/in/basant-salah-1348a6389" target="_blank" rel="noopener noreferrer" class="contact-link">
+                  <span class="contact-link-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                  </span>
+                  LinkedIn Profile
+                </a>
+              </li>
+              <li>
+                <a href="https://www.behance.net/basantsalah148" target="_blank" rel="noopener noreferrer" class="contact-link">
+                  <span class="contact-link-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 7h-7v-2h7v2zm1.726 10c-.442 1.297-2.029 3-5.101 3-3.074 0-5.564-2.297-5.564-5.625 0-3.325 2.25-5.652 5.527-5.652 3.044 0 4.971 1.646 5.101 3h-2.502c-.137-.443-.562-.984-1.599-.984-1.297 0-2.18.984-2.18 2.625 0 1.641.883 2.625 2.18 2.625.984 0 1.462-.441 1.599-.984h2.502zm-11.726 1h-3v-14h3v14zm-4.5-14h-3v14h3v-14z"/></svg>
+                  </span>
+                  Behance Portfolio
+                </a>
+              </li>
+            </ul>
+          </div>
+          <form class="contact-form glass-card reveal reveal-delay" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" required autocomplete="name" placeholder="Your name">
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required autocomplete="email" placeholder="your@email.com">
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" required placeholder="Project inquiry">
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required placeholder="Tell me about your project..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Basant Salah. Crafted with passion & precision.</p>
+      <div class="footer-social">
+        <a href="mailto:basantsalah610@gmail.com" aria-label="Email Basant Salah">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/basant-salah-1348a6389" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="https://www.behance.net/basantsalah148" target="_blank" rel="noopener noreferrer" aria-label="Behance">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 7h-7v-2h7v2zm1.726 10c-.442 1.297-2.029 3-5.101 3-3.074 0-5.564-2.297-5.564-5.625 0-3.325 2.25-5.652 5.527-5.652 3.044 0 4.971 1.646 5.101 3h-2.502c-.137-.443-.562-.984-1.599-.984-1.297 0-2.18.984-2.18 2.625 0 1.641.883 2.625 2.18 2.625.984 0 1.462-.441 1.599-.984h2.502zm-11.726 1h-3v-14h3v14zm-4.5-14h-3v14h3v-14z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
